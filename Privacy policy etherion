@@ -38,13 +38,13 @@
 <p class="date">Last updated: March 20, 2026</p>
 
 <div class="summary-box">
-  <strong>Plain-English Summary:</strong> Dungeon of Etherion does not collect, share, or transmit any personal information. All game data (save files, scores, settings) is stored only on your device and never leaves it.
+  <strong>Plain-English Summary:</strong> Dungeon of Etherion stores most game data only on your device. The one exception is the Hall of Legends leaderboard — if you choose to submit a score, the display name you enter and your game stats are sent to and stored on a Firebase server, where they are visible to all players worldwide. No account, email address, or personally identifying information is required or collected.
 </div>
 
 <p>This Privacy Policy describes how JeremyCoApps ("we", "us", or "our") handles information in connection with the <em>Dungeon of Etherion</em> mobile application (the "App") available on Google Play.</p>
 
 <h2>1. Information We Collect</h2>
-<p>We do not collect any personal information from users. The App does not require you to create an account, provide a name, email address, or any other identifying information in order to play.</p>
+<p>We do not collect any personal information from users. The App does not require you to create an account, provide an email address, or share any identifying information in order to play.</p>
 
 <h2>2. Data Stored on Your Device</h2>
 <p>The App stores the following game data locally on your device using your device's built-in storage (localStorage):</p>
@@ -52,39 +52,57 @@
   <li>Save slot data (character class, level, stats, inventory, floor progress)</li>
   <li>Settings (sound volume preferences)</li>
   <li>Game records (floor reached, run statistics)</li>
+  <li>Hall of Legends leaderboard entries (see Section 3)</li>
 </ul>
-<p>This data exists solely on your device. It is never transmitted to us, to any server, or to any third party. You can delete this data at any time by clearing the App's data in your device settings or by uninstalling the App.</p>
+<p>This data exists solely on your device and is never transmitted to us or to any remote server. You can delete this data at any time by clearing the App's data in your device settings or by uninstalling the App.</p>
 
-<h2>3. Internet Access</h2>
-<p>The App does not require an internet connection and does not transmit any data over the internet. No network requests are made during normal gameplay.</p>
-
-<h2>4. Third-Party Services</h2>
-<p>The App does not integrate any third-party services, including but not limited to:</p>
+<h2>3. Hall of Legends Leaderboard</h2>
+<p>The App includes an optional global leaderboard called the "Hall of Legends." If you choose to submit a score at the end of a run, you will be prompted to enter a display name (up to 16 characters). The following information is then transmitted over the internet and stored on a Firebase Realtime Database server operated by Google:</p>
 <ul>
-  <li>Analytics platforms (e.g., Google Analytics, Firebase)</li>
+  <li>Your chosen display name</li>
+  <li>Your score, floor reached, kills, and gold collected</li>
+  <li>Your character class</li>
+  <li>The date of the run</li>
+  <li>Run time (for speed runs)</li>
+</ul>
+<p>This leaderboard data is publicly visible to all players of the App worldwide. Please be aware of the following:</p>
+<ul>
+  <li>Score submission is entirely optional — you may skip it at any time.</li>
+  <li>We recommend you do not use your real name or any personally identifying information as your display name.</li>
+  <li>Once submitted, scores cannot be deleted by the player. If you wish to have a score removed, contact us at the email address below.</li>
+  <li>There is no ability to block, report, or moderate other leaderboard entries within the App.</li>
+</ul>
+
+<h2>4. Internet Access</h2>
+<p>The App requires an internet connection only for the optional leaderboard feature. When you submit a score or view leaderboard rankings, the App communicates with Firebase Realtime Database servers operated by Google. All other gameplay is fully offline and no data is transmitted during normal play.</p>
+
+<h2>5. Third-Party Services</h2>
+<p>The App uses <strong>Firebase Realtime Database</strong> (Google LLC) solely to store and retrieve global leaderboard scores. No other third-party services are used. Specifically, the App does not use:</p>
+<ul>
+  <li>Analytics platforms (e.g., Google Analytics)</li>
   <li>Advertising networks</li>
   <li>Crash reporting services</li>
   <li>Social media SDKs</li>
   <li>Payment processors</li>
 </ul>
-<p>No third-party code capable of collecting user data is included in the App.</p>
+<p>Firebase's privacy practices are governed by Google's Privacy Policy, available at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 
-<h2>5. Permissions</h2>
+<h2>6. Permissions</h2>
 <p>The App does not request any sensitive device permissions. It does not access your camera, microphone, location, contacts, photos, or any other personal data stored on your device.</p>
 
-<h2>6. Children's Privacy</h2>
-<p>The App is suitable for all ages, including children under the age of 13. Because we do not collect any personal information from any user, the App fully complies with the Children's Online Privacy Protection Act (COPPA) and similar laws. We do not knowingly collect personal information from children or adults.</p>
+<h2>7. Children's Privacy</h2>
+<p>The App is suitable for all ages, including children under the age of 13. We do not collect any personal information beyond what is voluntarily submitted via the leaderboard (a display name and game stats). The leaderboard is optional and can be skipped entirely. We encourage parents to advise children not to use their real name when submitting leaderboard scores. Outside of the optional leaderboard feature, the App fully complies with the Children's Online Privacy Protection Act (COPPA) and similar laws.</p>
 
-<h2>7. Data Security</h2>
+<h2>8. Data Security</h2>
 <p>Because all data is stored locally on your device and no data is transmitted externally, there is no risk of your information being intercepted or accessed by unauthorized parties through our App. The security of locally stored data is governed by your device's own security features.</p>
 
-<h2>8. Changes to This Policy</h2>
-<p>We may update this Privacy Policy from time to time if the App's functionality changes in a way that affects how data is handled. Any changes will be reflected by updating the "Last updated" date at the top of this page. We encourage you to review this policy periodically. Continued use of the App after any changes constitutes your acceptance of the updated policy.</p>
+<h2>9. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time if the App's functionality changes in a way that affects how data is handled. Any changes will be reflected by updating the "Last updated" date at the top of this page. Continued use of the App after any changes constitutes your acceptance of the updated policy.</p>
 
-<h2>9. Your Rights</h2>
-<p>Because we do not collect or store any personal data on our servers, there is no personal data held by us to access, correct, or delete. If you wish to remove locally stored game data, you may do so at any time through your device settings or by uninstalling the App.</p>
+<h2>10. Your Rights</h2>
+<p>Because we do not collect or store any personal data on our servers, there is no personal data held by us to access, correct, or delete. If you wish to remove locally stored game data including leaderboard entries, you may do so at any time through your device settings or by uninstalling the App.</p>
 
-<h2>10. Contact Us</h2>
+<h2>11. Contact Us</h2>
 <p>If you have any questions or concerns about this Privacy Policy, please contact us:</p>
 <p>
   <strong>Developer:</strong> JeremyCoApps<br>
