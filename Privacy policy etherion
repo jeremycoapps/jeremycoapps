@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy – Dungeon of Etherion by JeremyCoApps</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    font-family: Arial, sans-serif;
+    max-width: 820px;
+    margin: 40px auto;
+    padding: 0 24px 60px;
+    color: #333;
+    line-height: 1.75;
+    font-size: 16px;
+  }
+  h1 { font-size: 30px; color: #111; margin-bottom: 4px; }
+  h2 { font-size: 18px; color: #111; margin-top: 36px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+  p { margin: 12px 0; }
+  .date { color: #888; font-size: 14px; margin-bottom: 24px; }
+  .summary-box {
+    background: #f4f4f4;
+    border-left: 4px solid #555;
+    padding: 14px 18px;
+    border-radius: 4px;
+    margin: 20px 0 28px;
+    font-size: 15px;
+  }
+  ul { margin: 10px 0 10px 20px; padding: 0; }
+  li { margin-bottom: 6px; }
+  a { color: #0066cc; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="date">Last updated: March 20, 2026</p>
+
+<div class="summary-box">
+  <strong>Plain-English Summary:</strong> Dungeon of Etherion does not collect, share, or transmit any personal information. All game data (save files, scores, settings) is stored only on your device and never leaves it.
+</div>
+
+<p>This Privacy Policy describes how JeremyCoApps ("we", "us", or "our") handles information in connection with the <em>Dungeon of Etherion</em> mobile application (the "App") available on Google Play.</p>
+
+<h2>1. Information We Collect</h2>
+<p>We do not collect any personal information from users. The App does not require you to create an account, provide a name, email address, or any other identifying information in order to play.</p>
+
+<h2>2. Data Stored on Your Device</h2>
+<p>The App stores the following game data locally on your device using your device's built-in storage (localStorage):</p>
+<ul>
+  <li>Save slot data (character class, level, stats, inventory, floor progress)</li>
+  <li>Settings (sound volume preferences)</li>
+  <li>Game records (floor reached, run statistics)</li>
+</ul>
+<p>This data exists solely on your device. It is never transmitted to us, to any server, or to any third party. You can delete this data at any time by clearing the App's data in your device settings or by uninstalling the App.</p>
+
+<h2>3. Internet Access</h2>
+<p>The App does not require an internet connection and does not transmit any data over the internet. No network requests are made during normal gameplay.</p>
+
+<h2>4. Third-Party Services</h2>
+<p>The App does not integrate any third-party services, including but not limited to:</p>
+<ul>
+  <li>Analytics platforms (e.g., Google Analytics, Firebase)</li>
+  <li>Advertising networks</li>
+  <li>Crash reporting services</li>
+  <li>Social media SDKs</li>
+  <li>Payment processors</li>
+</ul>
+<p>No third-party code capable of collecting user data is included in the App.</p>
+
+<h2>5. Permissions</h2>
+<p>The App does not request any sensitive device permissions. It does not access your camera, microphone, location, contacts, photos, or any other personal data stored on your device.</p>
+
+<h2>6. Children's Privacy</h2>
+<p>The App is suitable for all ages, including children under the age of 13. Because we do not collect any personal information from any user, the App fully complies with the Children's Online Privacy Protection Act (COPPA) and similar laws. We do not knowingly collect personal information from children or adults.</p>
+
+<h2>7. Data Security</h2>
+<p>Because all data is stored locally on your device and no data is transmitted externally, there is no risk of your information being intercepted or accessed by unauthorized parties through our App. The security of locally stored data is governed by your device's own security features.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time if the App's functionality changes in a way that affects how data is handled. Any changes will be reflected by updating the "Last updated" date at the top of this page. We encourage you to review this policy periodically. Continued use of the App after any changes constitutes your acceptance of the updated policy.</p>
+
+<h2>9. Your Rights</h2>
+<p>Because we do not collect or store any personal data on our servers, there is no personal data held by us to access, correct, or delete. If you wish to remove locally stored game data, you may do so at any time through your device settings or by uninstalling the App.</p>
+
+<h2>10. Contact Us</h2>
+<p>If you have any questions or concerns about this Privacy Policy, please contact us:</p>
+<p>
+  <strong>Developer:</strong> JeremyCoApps<br>
+  <strong>Email:</strong> <a href="mailto:jeremycoapps@gmail.com">jeremycoapps@gmail.com</a>
+</p>
+
+</body>
+</html>
